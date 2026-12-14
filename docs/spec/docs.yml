@@ -1,5 +1,6 @@
 site_name: PEP specification
 nav:
+  - PEP specification docs: README.md
   - Getting started:
     - A simple example: simple-example.md
     - PEP specification: specification.md
