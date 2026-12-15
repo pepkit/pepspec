@@ -14,7 +14,7 @@ owns it:
 | `/spec/...` | this repo, `docs/spec/` |
 | `/data/publications.yaml`, the list on `/statistics/` | this repo, `docs/data/publications.yaml` |
 | `/eido/`, `/geofetch/`, `/looper/`, `/pephub/`, `/peppy/`, `/pipestat/` | `pepkit/<tool>`, `docs/` |
-| `/pephubclient/`, `/pepdbagent/`, `/geopephub/`, `/ubiquerg/` | `pepkit/<tool>`, `docs/` |
+| `/pephubclient/`, `/pepdbagent/`, `/geopephub/`, `/ubiquerg/`, `/peprs/` | `pepkit/<tool>`, `docs/` |
 | `/pypiper/`, `/yacman/` | `databio/<tool>`, `docs/` |
 | home page, `/citations/`, `/statistics/` | this repo, `docs/site/` |
 

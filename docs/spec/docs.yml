@@ -17,6 +17,7 @@ nav:
   - Implementations:
     - 'Python package: peppy': peppy.md
     - 'R package: pepr': pepr.md
+    - 'Rust package: peprs': peprs.md
   - Reference:
     - How to cite: /citations/
     - Changelog: changelog.md
