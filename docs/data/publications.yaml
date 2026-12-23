@@ -55,6 +55,16 @@ publications:
     tools: [pepatac]
     evidence: fulltext:PPR1320807
     added: 2026-10-18
+  - doi: 10.64898/2026.11.01.763277
+    title: >-
+      SMARCA4 mutations promote chemotherapy resistance in T-acute lymphoblastic
+      leukemia through altered chromatin remodeling at AP1-associated regulatory
+      regions
+    authors: Garcia-Hernandez et al.
+    year: 2026
+    tools: []
+    evidence: cites:10.1093/nargab/lqab101
+    added: 2026-12-23
   - doi: 10.64898/2026.07.20.739619
     title: Plasmodium blood-stage induces trained immunity in hepatocytes
     authors: Glennon et al.
@@ -62,6 +72,16 @@ publications:
     tools: []
     evidence: cites:10.1093/nargab/lqab101
     added: 2026-11-11
+  - doi: 10.1016/j.ccell.2026.02.010
+    title: >-
+      A tumor-associated photoreceptor signature unifies distinct central
+      nervous system malignancies
+    authors: Gudenas et al.
+    year: 2026
+    journal: Cancer Cell
+    tools: []
+    evidence: cites:10.1093/nargab/lqab101
+    added: 2026-12-23
   - doi: 10.1158/1541-7786.mcr-26-0065
     title: >-
       Integrative Transcriptional and Chromatin Analyses Reveal Enhancer-Mediated
@@ -72,6 +92,16 @@ publications:
     tools: []
     evidence: cites:10.1093/nargab/lqab101
     added: 2026-11-11
+  - doi: 10.1093/bioinformatics/btag814
+    title: >-
+      MetaHQ: harmonized, high-quality metadata annotations of public omics
+      samples and studies
+    authors: Hicks et al.
+    year: 2026
+    journal: Bioinformatics
+    tools: []
+    evidence: cites:10.1093/bioinformatics/btad069
+    added: 2026-12-23
   - doi: 10.1186/s12859-026-06382-7
     title: >-
       ChromAcS: an automated and flexible GUI for end-to-end reproducible ATAC-seq
@@ -92,6 +122,16 @@ publications:
     tools: []
     evidence: cites:10.1093/nargab/lqab101
     added: 2026-08-27
+  - doi: 10.1038/s41588-026-02823-4
+    title: >-
+      Evolutionary lineage-specific and heterochromatin-independent repression
+      of transposon-derived sequences
+    authors: Matsushima et al.
+    year: 2026
+    journal: Nature Genetics
+    tools: []
+    evidence: cites:10.1093/nargab/lqab101
+    added: 2026-12-23
   - doi: 10.5772/intechopen.1013230
     title: >-
       Perspectives Chapter: Data-Centric Strategies for Machine Learning-Driven
@@ -122,6 +162,16 @@ publications:
     tools: []
     evidence: cites:10.1093/gigascience/giab077
     added: 2026-08-27
+  - doi: 10.1242/bio.063007
+    title: >-
+      Transcriptional boosting and buffering during neurodevelopment by shifts
+      in mRNA instability
+    authors: Mufteev et al.
+    year: 2026
+    journal: Biology Open
+    tools: []
+    evidence: cites:10.1093/gigascience/giab077
+    added: 2026-12-23
   - doi: 10.64898/2026.09.26.754596
     title: >-
       LOL: a Python package for leakage-aware phenotype prediction and confounding
@@ -162,6 +212,16 @@ publications:
     tools: []
     evidence: cites:10.1093/gigascience/giab077
     added: 2026-08-27
+  - doi: 10.1093/nar/gkag1167
+    title: >-
+      miRNATissueAtlas 2027 update: exploring miRNA expression comparability
+      across human, mouse, and macaque
+    authors: Rishik et al.
+    year: 2026
+    journal: Nucleic Acids Research
+    tools: []
+    evidence: cites:10.1093/bioinformatics/btad069
+    added: 2026-12-23
   - doi: 10.1038/s42003-025-09457-y
     title: >-
       Hypoxia leads to reduced mito-nuclear gene expression and increased mtDNA
@@ -239,6 +299,15 @@ publications:
     tools: []
     evidence: cites:10.1093/nargab/lqab101
     added: 2026-08-27
+  - doi: 10.48550/arxiv.2509.10432
+    title: >-
+      Standards in the Preparation of Biomedical Research Metadata: A Bridge2AI
+      Perspective
+    authors: Caufield et al.
+    year: 2025
+    tools: []
+    evidence: cites:10.1093/gigascience/giab077
+    added: 2026-12-23
   - doi: 10.1093/nar/gkaf952
     title: 'OncoDB 2.0: a comprehensive platform for integrated pan-cancer omics analysis'
     authors: Cho et al.
